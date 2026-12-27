@@ -3,6 +3,36 @@ const translations = {
     lang: "fr",
     title: "Hôpital universitaire de télémédecine Ngandu",
     description: "Ngandu University Telemedicine Hospital développe un service de soins connectés avec des hôpitaux partenaires et des cliniciens agréés.",
+    skipLink: "Aller au contenu principal",
+    appointmentCta: "Demander une consultation",
+    dialogEyebrow: "DEMANDE DE RENDEZ-VOUS",
+    dialogTitle: "Demander un suivi par une équipe de soins",
+    dialogIntro: "Indiquez uniquement les informations nécessaires pour qu’une équipe puisse vous recontacter. Cette demande ne réserve ni ne confirme un rendez-vous.",
+    dialogNotice: "N’indiquez pas de symptômes, de diagnostics ni de dossiers médicaux. En cas d’urgence, contactez les services d’urgence locaux ou l’hôpital le plus proche.",
+    privacyNote: "Les coordonnées sont chiffrées, accessibles uniquement au personnel autorisé et supprimées après 30 jours.",
+    dialogClose: "Fermer la demande de rendez-vous",
+    formLegend: "Votre demande",
+    fieldName: "Nom complet",
+    fieldEmail: "E-mail (facultatif)",
+    fieldPhone: "Téléphone (facultatif)",
+    contactHint: "Indiquez au moins un moyen de vous contacter.",
+    fieldRegion: "Ville, district ou région",
+    fieldMode: "Type de consultation souhaité",
+    modePlaceholder: "Choisissez une option",
+    modeVideo: "Consultation vidéo",
+    modePhone: "Consultation téléphonique",
+    modeEither: "L’un ou l’autre",
+    consentText: "J’accepte d’être contacté au sujet de cette demande. Je comprends qu’il ne s’agit pas d’un rendez-vous confirmé.",
+    formSubmit: "Envoyer la demande",
+    requestChecking: "Vérification de la disponibilité du service sécurisé…",
+    requestSending: "Envoi de votre demande…",
+    requestUnavailable: "Les demandes en ligne ne sont pas encore ouvertes. Aucune information n’a été envoyée.",
+    requestReady: "Les demandes de suivi sont ouvertes, mais aucun rendez-vous n’est confirmé.",
+    requestContactRequired: "Indiquez une adresse e-mail ou un numéro de téléphone.",
+    requestValidation: "Vérifiez les champs et réessayez.",
+    requestRateLimited: "Trop de demandes ont été envoyées. Veuillez réessayer plus tard.",
+    requestFailure: "Impossible de confirmer si la demande a été reçue. Vérifiez avant de réessayer.",
+    requestSuccess: "Demande reçue pour suivi. Ceci ne confirme pas un rendez-vous.",
     homeLabel: "Accueil de l’Hôpital universitaire de télémédecine Ngandu",
     navLabel: "Navigation principale",
     languageLabel: "Choisir la langue",
@@ -78,6 +108,36 @@ const translations = {
     lang: "sw",
     title: "Hospitali ya Chuo Kikuu ya Tiba kwa Simu ya Ngandu",
     description: "Hospitali ya Tiba kwa Simu ya Chuo Kikuu ya Ngandu inaunda huduma ya afya iliyounganishwa na hospitali washirika za eneo husika na wahudumu wa afya wenye leseni.",
+    skipLink: "Ruka hadi kwenye maudhui makuu",
+    appointmentCta: "Omba mashauriano",
+    dialogEyebrow: "OMBI LA MIADI",
+    dialogTitle: "Omba ufuatiliaji kutoka kwa timu ya afya",
+    dialogIntro: "Toa taarifa zinazohitajika tu ili timu iweze kuwasiliana nawe. Ombi hili haliweki wala kuthibitisha miadi.",
+    dialogNotice: "Usiandike dalili, utambuzi wa ugonjwa, au rekodi za afya. Katika dharura, wasiliana na huduma za dharura za eneo lako au hospitali iliyo karibu.",
+    privacyNote: "Taarifa za mawasiliano husimbwa kwa njia fiche, huonekana kwa wafanyakazi walioidhinishwa tu, na hufutwa baada ya siku 30.",
+    dialogClose: "Funga ombi la miadi",
+    formLegend: "Ombi lako",
+    fieldName: "Majina kamili",
+    fieldEmail: "Barua pepe (si lazima)",
+    fieldPhone: "Simu (si lazima)",
+    contactHint: "Toa angalau njia moja ya kuwasiliana nawe.",
+    fieldRegion: "Mji, wilaya, au eneo",
+    fieldMode: "Aina ya miadi unayopendelea",
+    modePlaceholder: "Chagua moja",
+    modeVideo: "Mashauriano ya video",
+    modePhone: "Mashauriano ya simu",
+    modeEither: "Yoyote inafaa",
+    consentText: "Ninakubali kuwasiliana nami kuhusu ombi hili. Ninaelewa kuwa huu si uthibitisho wa miadi.",
+    formSubmit: "Tuma ombi",
+    requestChecking: "Inakagua upatikanaji wa mfumo salama wa maombi…",
+    requestSending: "Inatuma ombi lako…",
+    requestUnavailable: "Maombi ya mtandaoni bado hayajafunguliwa. Hakuna taarifa iliyotumwa.",
+    requestReady: "Maombi ya ufuatiliaji yanapokelewa, lakini hakuna miadi iliyothibitishwa.",
+    requestContactRequired: "Weka anwani ya barua pepe au nambari ya simu.",
+    requestValidation: "Kagua sehemu ulizojaza kisha ujaribu tena.",
+    requestRateLimited: "Maombi mengi yametumwa. Tafadhali jaribu tena baadaye.",
+    requestFailure: "Hatukuweza kuthibitisha kama ombi limepokelewa. Hakiki kabla ya kujaribu tena.",
+    requestSuccess: "Ombi lako limepokelewa kwa ufuatiliaji. Huu si uthibitisho wa miadi.",
     homeLabel: "Ukurasa wa mwanzo wa Hospitali ya Chuo Kikuu ya Tiba kwa Simu ya Ngandu",
     navLabel: "Urambazaji mkuu",
     languageLabel: "Chagua lugha",
@@ -153,6 +213,36 @@ const translations = {
     lang: "es",
     title: "Hospital Universitario de Telemedicina Ngandu",
     description: "El Hospital Universitario de Telemedicina Ngandu está desarrollando un servicio de atención conectada con hospitales locales asociados y profesionales clínicos autorizados.",
+    skipLink: "Ir al contenido principal",
+    appointmentCta: "Solicitar una consulta",
+    dialogEyebrow: "SOLICITUD DE CITA",
+    dialogTitle: "Solicita seguimiento de un equipo de atención",
+    dialogIntro: "Comparte solo los datos necesarios para que un equipo pueda contactarte. Esta solicitud no reserva ni confirma una cita.",
+    dialogNotice: "No incluyas síntomas, diagnósticos ni historiales médicos. En caso de emergencia, contacta con los servicios de emergencia locales o acude al hospital más cercano.",
+    privacyNote: "Los datos de contacto se cifran, solo los ve el personal autorizado y se eliminan después de 30 días.",
+    dialogClose: "Cerrar solicitud de cita",
+    formLegend: "Tu solicitud",
+    fieldName: "Nombre completo",
+    fieldEmail: "Correo electrónico (opcional)",
+    fieldPhone: "Teléfono (opcional)",
+    contactHint: "Indica al menos una forma de contacto.",
+    fieldRegion: "Ciudad, distrito o región",
+    fieldMode: "Tipo de consulta preferido",
+    modePlaceholder: "Elige una opción",
+    modeVideo: "Consulta por video",
+    modePhone: "Consulta telefónica",
+    modeEither: "Cualquiera de las dos",
+    consentText: "Acepto que me contacten sobre esta solicitud. Entiendo que no es una cita confirmada.",
+    formSubmit: "Enviar solicitud",
+    requestChecking: "Comprobando si el servicio seguro de solicitudes está disponible…",
+    requestSending: "Enviando tu solicitud…",
+    requestUnavailable: "Las solicitudes en línea aún no están abiertas. No se ha enviado ningún dato.",
+    requestReady: "Se aceptan solicitudes de seguimiento, pero ninguna cita está confirmada.",
+    requestContactRequired: "Indica un correo electrónico o un número de teléfono.",
+    requestValidation: "Revisa los campos e inténtalo de nuevo.",
+    requestRateLimited: "Se han enviado demasiadas solicitudes. Inténtalo más tarde.",
+    requestFailure: "No pudimos confirmar si se recibió la solicitud. Compruébalo antes de volver a intentarlo.",
+    requestSuccess: "Solicitud recibida para seguimiento. Esto no confirma una cita.",
     homeLabel: "Inicio del Hospital Universitario de Telemedicina Ngandu",
     navLabel: "Navegación principal",
     languageLabel: "Elegir idioma",
@@ -228,6 +318,36 @@ const translations = {
     lang: "ar",
     title: "مستشفى نغاندو الجامعي للطب عن بُعد",
     description: "يعمل مستشفى نغاندو الجامعي للطب عن بُعد على تطوير خدمة رعاية مترابطة بالتعاون مع مستشفيات محلية وأطباء مرخصين.",
+    skipLink: "انتقل إلى المحتوى الرئيسي",
+    appointmentCta: "طلب استشارة",
+    dialogEyebrow: "طلب موعد",
+    dialogTitle: "اطلب متابعة من فريق الرعاية",
+    dialogIntro: "شارك المعلومات اللازمة فقط كي يتمكن الفريق من التواصل معك. هذا الطلب لا يحجز موعدًا ولا يؤكده.",
+    dialogNotice: "لا تذكر الأعراض أو التشخيصات أو السجلات الطبية. في حالات الطوارئ، اتصل بخدمات الطوارئ المحلية أو توجّه إلى أقرب مستشفى.",
+    privacyNote: "تُشفّر بيانات الاتصال ولا يطّلع عليها إلا الموظفون المخوّلون، وتُحذف بعد 30 يومًا.",
+    dialogClose: "إغلاق طلب الموعد",
+    formLegend: "طلبك",
+    fieldName: "الاسم الكامل",
+    fieldEmail: "البريد الإلكتروني (اختياري)",
+    fieldPhone: "الهاتف (اختياري)",
+    contactHint: "أدخل وسيلة واحدة على الأقل للتواصل معك.",
+    fieldRegion: "المدينة أو المنطقة",
+    fieldMode: "نوع الموعد المفضل",
+    modePlaceholder: "اختر خيارًا",
+    modeVideo: "استشارة عبر الفيديو",
+    modePhone: "استشارة هاتفية",
+    modeEither: "كلا الخيارين مناسبان",
+    consentText: "أوافق على التواصل معي بشأن هذا الطلب. وأفهم أن هذا ليس موعدًا مؤكدًا.",
+    formSubmit: "إرسال الطلب",
+    requestChecking: "جارٍ التحقق من توفر خدمة الطلبات الآمنة…",
+    requestSending: "جارٍ إرسال طلبك…",
+    requestUnavailable: "لم تُفتح الطلبات عبر الإنترنت بعد. لم يتم إرسال أي معلومات.",
+    requestReady: "يمكن إرسال طلبات المتابعة، لكن لم يتم تأكيد أي موعد.",
+    requestContactRequired: "أدخل بريدًا إلكترونيًا أو رقم هاتف.",
+    requestValidation: "تحقق من الحقول ثم أعد المحاولة.",
+    requestRateLimited: "أُرسلت طلبات كثيرة. يُرجى المحاولة لاحقًا.",
+    requestFailure: "تعذّر التأكد من استلام الطلب. تحقّق قبل إعادة المحاولة.",
+    requestSuccess: "تم استلام طلب المتابعة. هذا لا يؤكد موعدًا.",
     homeLabel: "الصفحة الرئيسية لمستشفى نغاندو الجامعي للطب عن بُعد",
     navLabel: "التنقل الرئيسي",
     languageLabel: "اختر اللغة",
@@ -303,6 +423,36 @@ const translations = {
     lang: "ln",
     title: "Lopitalo ya Ngandu ya Telemedisina ya Iniversite",
     description: "Lopitalo ya Ngandu ya Telemedisina ya Iniversite ezali kobongisa lisalisi ya bokolɔngɔnɔ na boyokani na balopitalo ya pene mpe minganga oyo bazwi ndingisa.",
+    skipLink: "Kende na makambo ya ntina",
+    appointmentCta: "Senga lisolo na monganga",
+    dialogEyebrow: "KOSENGA NTANGO YA KOSOLOLA",
+    dialogTitle: "Senga ete ekipi ya lisalisi elandela yo",
+    dialogIntro: "Pesa kaka makambo oyo esengeli mpo ekipi ekoka kozongela yo. Kosenga oyo ezali kotia to kondimisa rendez-vous te.",
+    dialogNotice: "Koma bilembo ya bokono, maladi oyo monganga alobi, to mikanda ya monganga te. Soki ezali likambo ya lombangu, benga lisalisi ya lombangu to kende na lopitalo ya pene.",
+    privacyNote: "Makambo ya kokutana ebombami na ndenge ya sekele, basali oyo bandimami kaka nde bakoki komona yango, mpe elongolamaka nsima ya mikolo 30.",
+    dialogClose: "Kanga kosenga rendez-vous",
+    formLegend: "Kosenga na yo",
+    fieldName: "Kombo mobimba",
+    fieldEmail: "Email (okoki kotika mpamba)",
+    fieldPhone: "Telefone (okoki kotika mpamba)",
+    contactHint: "Pesa ata lolenge moko ya kozongela yo.",
+    fieldRegion: "Engumba, etuka, to esika",
+    fieldMode: "Lolenge ya kosolola olingi",
+    modePlaceholder: "Pona moko",
+    modeVideo: "Kosolola na video",
+    modePhone: "Kosolola na telefone",
+    modeEither: "Nyonso ekoki",
+    consentText: "Nandimi ete bokoki kozongela ngai mpo na kosenga oyo. Nayebi ete oyo ezali rendez-vous oyo endimami te.",
+    formSubmit: "Tinda kosenga",
+    requestChecking: "Tozali kotala soki mosala ya kosenga ezali...",
+    requestSending: "Tozali kotinda kosenga na yo...",
+    requestUnavailable: "Naino bato bakoki kosenga na internet te. Sango moko te etindami.",
+    requestReady: "Okoki kosenga ete ekipi elandela yo, kasi rendez-vous endimami naino te.",
+    requestContactRequired: "Tia email to nimero ya telefone.",
+    requestValidation: "Talá bisika otondisi mpe meka lisusu.",
+    requestRateLimited: "Bato batindi masengi mingi. Meka lisusu sima.",
+    requestFailure: "Tokoki te koyeba soki tozwaki kosenga. Talá lisusu liboso ya kotinda lisusu.",
+    requestSuccess: "Tozwi kosenga na yo mpo na kolandela. Oyo ezali kondimisa rendez-vous te.",
     homeLabel: "Lokasa ya ebandeli ya Lopitalo ya Ngandu ya Telemedisina ya Iniversite",
     navLabel: "Navigasyo ya liboso",
     languageLabel: "Pona lokota",
@@ -378,6 +528,36 @@ const translations = {
     lang: "lua",
     title: "Lopitalu wa Ngandu wa Telemedisina wa Yunivesite",
     description: "Lopitalu wa Ngandu wa Telemedisina wa Yunivesite udi ulongolola mudimu wa buanga mu buobelele ne milopitalu ya pabuipi ne bantu ba buanga ba lutulu.",
+    skipLink: "Tungunuka ku malu manene",
+    appointmentCta: "Lomba kulonga ne muntu wa buanga",
+    dialogEyebrow: "KULOMBA NZUVU YA BUANGA",
+    dialogTitle: "Lomba ekipi ya buanga ikuakidile",
+    dialogIntro: "Pesha malu adi afua bua ekipi ikuakidile. Kulomba oku kukeba to kulangisha nzuvu wa buanga ne kujadika nanku to.",
+    dialogNotice: "Kadi wandike bilema, mikenji ya maladi, to mikanda ya buanga. Padi tshinyi tshia tshinyi, benga bantu ba tshinyi ba pabuipi nenu to enda ku lopitalu mupabuipi.",
+    privacyNote: "Malu a kukuakidila abikibue ne lubanza, bantu ba mudimu ba lutulu nibo bakonsha kubala, ne malondolola nsualu wa bilumbu 30.",
+    dialogClose: "Kanga kulomba nzuvu wa buanga",
+    formLegend: "Kulomba kwebe",
+    fieldName: "Dina ne dina dia kubadika",
+    fieldEmail: "Email (kabiena bifua)",
+    fieldPhone: "Telefone (kabiena bifua)",
+    contactHint: "Pesha nzila umue wa kukuakidila.",
+    fieldRegion: "Muaba, tshilobo, to ditunga",
+    fieldMode: "Mushindu wa kusolola udi ulonda",
+    modePlaceholder: "Sungula umue",
+    modeVideo: "Kusolola mu video",
+    modePhone: "Kusolola mu telefone",
+    modeEither: "Yonsu ibidi ifua",
+    consentText: "Ndi nsue bua bantu banguakidile bua kulomba oku. Ndi mvua ne oku kena nzuvu wa buanga ujadikibue.",
+    formSubmit: "Tuma kulomba",
+    requestChecking: "Tudi tutangila padi nzila wa kulomba wa lutulu udiho...",
+    requestSending: "Tudi tutuma kulomba kwebe...",
+    requestUnavailable: "Kulomba mu internet kukatange. Kakuna malu atumibue.",
+    requestReady: "Kulomba bua ekipi ikuakidile kudi kuenzeka, kanshi nzuvu wa buanga kena ujadikibue.",
+    requestContactRequired: "Tula email to nimero ya telefone.",
+    requestValidation: "Tala malu onso udiwandike, ulonde ne kujadika.",
+    requestRateLimited: "Kulomba kuingi kutumibue. Lomba dipepe.",
+    requestFailure: "Tudi kabena bumanye padi kulomba kwakidibue. Tala bimpe kumpala kua kulomba kabidi.",
+    requestSuccess: "Kulomba kwaku kwakidibue bua kulondolola. Oku kena kujadika nzuvu wa buanga.",
     homeLabel: "Nshila wa kumpala wa Lopitalu wa Ngandu wa Telemedisina wa Yunivesite",
     navLabel: "Nshila ya kulonda",
     languageLabel: "Sungula ludimi",
@@ -451,30 +631,52 @@ const translations = {
   }
 };
 
+const locale = new URLSearchParams(window.location.search).get("lang");
+const pageTranslation = locale ? translations[locale] : undefined;
+const englishUi = {
+  skipLink: "Skip to main content",
+  appointmentCta: "Request a consultation",
+  dialogEyebrow: "APPOINTMENT REQUEST",
+  dialogTitle: "Request follow-up from a care team",
+  dialogIntro: "Share only the details needed for a team to follow up. This request does not book or confirm an appointment.",
+  dialogNotice: "Do not include symptoms, diagnoses, or medical records. For emergencies, contact your local emergency services or nearest hospital.",
+  privacyNote: "Contact details are encrypted at rest, visible only to authorized staff, and deleted after 30 days.",
+  dialogClose: "Close appointment request",
+  formLegend: "Your request",
+  fieldName: "Full name",
+  fieldEmail: "Email (optional)",
+  fieldPhone: "Phone (optional)",
+  contactHint: "Provide at least one way to contact you.",
+  fieldRegion: "Town, district, or region",
+  fieldMode: "Preferred appointment type",
+  modePlaceholder: "Choose an option",
+  modeVideo: "Video consultation",
+  modePhone: "Phone consultation",
+  modeEither: "Either is fine",
+  consentText: "I agree to be contacted about this request. I understand this is not a confirmed appointment.",
+  formSubmit: "Send request",
+  requestChecking: "Checking whether secure request intake is available…",
+  requestSending: "Sending your request…",
+  requestUnavailable: "Online requests are not open yet. No information has been sent.",
+  requestReady: "Follow-up requests are open, but no appointment is confirmed.",
+  requestContactRequired: "Enter an email address or phone number.",
+  requestValidation: "Check the form fields and try again.",
+  requestRateLimited: "Too many requests were sent. Please try again later.",
+  requestFailure: "We couldn't confirm your request. Check before retrying.",
+  requestSuccess: "Request received for follow-up. This does not confirm an appointment."
+};
+const translate = (key) => pageTranslation?.[key] || englishUi[key] || key;
+const languageSelect = document.querySelector("#language-select");
 const menuToggle = document.querySelector(".menu-toggle");
 const mainNav = document.querySelector("#main-nav");
+const appointmentDialog = document.querySelector("#appointment-dialog");
+const appointmentForm = document.querySelector("#appointment-form");
+const appointmentFields = document.querySelector("#appointment-fields");
+const appointmentSubmit = document.querySelector("#appointment-submit");
+const formStatus = document.querySelector("#form-status");
+const appointmentEmail = document.querySelector("#request-email");
+const appointmentPhone = document.querySelector("#request-phone");
 let menuLabels = { open: "Open navigation", close: "Close navigation" };
-
-if (menuToggle && mainNav) {
-  menuToggle.addEventListener("click", () => {
-    const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
-    menuToggle.setAttribute("aria-expanded", String(!isOpen));
-    menuToggle.setAttribute("aria-label", isOpen ? menuLabels.open : menuLabels.close);
-    mainNav.classList.toggle("is-open", !isOpen);
-  });
-
-  mainNav.addEventListener("click", (event) => {
-    if (event.target instanceof HTMLAnchorElement && window.matchMedia("(max-width: 640px)").matches) {
-      menuToggle.setAttribute("aria-expanded", "false");
-      menuToggle.setAttribute("aria-label", menuLabels.open);
-      mainNav.classList.remove("is-open");
-    }
-  });
-}
-
-const locale = new URLSearchParams(window.location.search).get("lang");
-const languageSelect = document.querySelector("#language-select");
-const pageTranslation = locale ? translations[locale] : undefined;
 
 if (pageTranslation) {
   menuLabels = { open: pageTranslation.menuOpen, close: pageTranslation.menuClose };
@@ -513,9 +715,180 @@ if (pageTranslation) {
   }
 }
 
+if (menuToggle && mainNav) {
+  menuToggle.addEventListener("click", () => {
+    const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+    menuToggle.setAttribute("aria-expanded", String(!isOpen));
+    menuToggle.setAttribute("aria-label", isOpen ? menuLabels.open : menuLabels.close);
+    mainNav.classList.toggle("is-open", !isOpen);
+  });
+
+  mainNav.addEventListener("click", (event) => {
+    if (event.target instanceof HTMLAnchorElement && window.matchMedia("(max-width: 640px)").matches) {
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", menuLabels.open);
+      mainNav.classList.remove("is-open");
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      if (appointmentDialog?.open) {
+        event.preventDefault();
+        appointmentDialog.close();
+      }
+      if (menuToggle.getAttribute("aria-expanded") === "true") {
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", menuLabels.open);
+        mainNav.classList.remove("is-open");
+      }
+    }
+  });
+}
+
 if (languageSelect) {
   languageSelect.addEventListener("change", () => {
     window.location.assign(new URL(languageSelect.value, window.location.href));
+  });
+}
+
+if (appointmentDialog instanceof HTMLDialogElement) {
+  document.querySelectorAll("[data-open-appointment]").forEach((button) => {
+    button.addEventListener("click", () => {
+      if (menuToggle?.getAttribute("aria-expanded") === "true") {
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", menuLabels.open);
+        mainNav.classList.remove("is-open");
+      }
+      appointmentDialog.showModal();
+    });
+  });
+  document.querySelectorAll("[data-close-appointment]").forEach((button) => {
+    button.addEventListener("click", () => appointmentDialog.close());
+  });
+  appointmentDialog.addEventListener("click", (event) => {
+    if (event.target === appointmentDialog) {
+      appointmentDialog.close();
+    }
+  });
+}
+
+async function checkRequestIntake() {
+  if (!appointmentFields || !formStatus) {
+    return;
+  }
+
+  formStatus.textContent = translate("requestChecking");
+  if (window.location.protocol === "file:") {
+    formStatus.textContent = translate("requestUnavailable");
+    return;
+  }
+
+  let response;
+  try {
+    response = await fetch("./api/status", { cache: "no-store" });
+  } catch {
+    formStatus.textContent = translate("requestUnavailable");
+    return;
+  }
+  if (!response.ok) {
+    formStatus.textContent = translate("requestUnavailable");
+    return;
+  }
+
+  let status;
+  try {
+    status = await response.json();
+  } catch (error) {
+    console.error("The appointment service returned an invalid status response.", error);
+    formStatus.textContent = translate("requestUnavailable");
+    return;
+  }
+  if (status.requestIntakeEnabled !== true) {
+    formStatus.textContent = translate("requestUnavailable");
+    return;
+  }
+
+  appointmentFields.disabled = false;
+  formStatus.textContent = translate("requestReady");
+}
+
+if (appointmentForm && appointmentFields && appointmentSubmit && formStatus) {
+  checkRequestIntake();
+  appointmentForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (appointmentFields.disabled || !appointmentForm.reportValidity()) {
+      return;
+    }
+    if (!appointmentEmail.value.trim() && !appointmentPhone.value.trim()) {
+      formStatus.textContent = translate("requestContactRequired");
+      appointmentEmail.focus();
+      return;
+    }
+
+    const formData = new FormData(appointmentForm);
+    const request = {
+      fullName: formData.get("fullName"),
+      email: formData.get("email"),
+      phone: formData.get("phone"),
+      region: formData.get("region"),
+      preferredMode: formData.get("preferredMode"),
+      consent: formData.get("consent") === "on",
+      website: formData.get("website")
+    };
+    appointmentSubmit.disabled = true;
+    appointmentForm.setAttribute("aria-busy", "true");
+    formStatus.textContent = translate("requestSending");
+
+    let response;
+    try {
+      response = await fetch("./api/appointment-requests", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(request)
+      });
+    } catch {
+      formStatus.textContent = translate("requestFailure");
+      appointmentSubmit.disabled = false;
+      appointmentForm.removeAttribute("aria-busy");
+      return;
+    }
+
+    appointmentSubmit.disabled = false;
+    appointmentForm.removeAttribute("aria-busy");
+    if (response.status === 429) {
+      formStatus.textContent = translate("requestRateLimited");
+      return;
+    }
+    if (response.status === 400 || response.status === 415 || response.status === 413) {
+      formStatus.textContent = translate("requestValidation");
+      return;
+    }
+    if (response.status === 503) {
+      appointmentFields.disabled = true;
+      formStatus.textContent = translate("requestUnavailable");
+      return;
+    }
+    if (!response.ok) {
+      formStatus.textContent = translate("requestFailure");
+      return;
+    }
+
+    let result;
+    try {
+      result = await response.json();
+    } catch (error) {
+      console.error("The appointment service returned an invalid request response.", error);
+      formStatus.textContent = translate("requestFailure");
+      return;
+    }
+    if (response.status !== 201 || result.status !== "pending_review" || !result.id) {
+      formStatus.textContent = translate("requestFailure");
+      return;
+    }
+
+    appointmentForm.reset();
+    formStatus.textContent = translate("requestSuccess");
   });
 }
 

@@ -1,0 +1,13 @@
+{
+  "name": "ngandu-telemedicine-hospital",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ngandu University Telemedicine Hospital website and appointment-request API",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
