@@ -53,6 +53,7 @@ function readConfig(env = process.env) {
     encryptionKey: Buffer.from(encryptionKey, "hex"),
     host: env.HOST || "127.0.0.1",
     port,
+    trustProxy: env.TRUST_PROXY === "true",
     requestIntakeEnabled: env.APPOINTMENT_REQUESTS_ENABLED === "true"
   };
 }
@@ -248,7 +249,8 @@ function createApp({
   adminToken,
   databasePath,
   encryptionKey,
-  requestIntakeEnabled = false
+  requestIntakeEnabled = false,
+  trustProxy = false
 }) {
   if (!Buffer.isBuffer(encryptionKey) || encryptionKey.length !== 32) {
     throw new Error("A 32-byte appointment data encryption key is required.");
@@ -305,7 +307,11 @@ function createApp({
           sendJson(response, 503, { error: "Online appointment requests are not open." });
           return;
         }
-        if (!rateLimit(request.socket.remoteAddress || "unknown")) {
+        const forwardedAddress = trustProxy ? request.headers["x-real-ip"] : "";
+        const clientAddress = typeof forwardedAddress === "string" && forwardedAddress.trim()
+          ? forwardedAddress.trim()
+          : request.socket.remoteAddress || "unknown";
+        if (!rateLimit(clientAddress)) {
           sendJson(response, 429, { error: "Too many requests. Try again later." });
           return;
         }

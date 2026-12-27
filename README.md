@@ -34,3 +34,32 @@ npm test
 ```
 
 GitHub Pages cannot run this API. Deploy the Node server separately behind HTTPS, configure secure backups and access controls, and complete local privacy, legal, clinical, and translation reviews before enabling real requests. The API is a request-intake foundation; it does not check clinician coverage, schedule a visit, send notifications, or provide medical care.
+
+## Deploy with Docker and HTTPS
+
+The `deployment/` folder contains a Docker Compose setup for the Node API behind Caddy. Caddy obtains and renews HTTPS certificates automatically. This does not create a public deployment by itself: you need a VPS with Docker Compose installed, a domain whose DNS points to that VPS, and inbound ports 80 and 443 open.
+
+From the repository root, create a `.env` file with a real domain and fresh secrets:
+
+```powershell
+$domain = Read-Host "Public hostname (for example, care.example.org)"
+$key = [Convert]::ToHexString([Security.Cryptography.RandomNumberGenerator]::GetBytes(32))
+$token = [Convert]::ToBase64String([Security.Cryptography.RandomNumberGenerator]::GetBytes(48))
+$config = (Get-Content .env.example -Raw).Replace("telemedicine.example.org", $domain).Replace("replace-with-64-hex-characters", $key).Replace("replace-with-at-least-32-random-bytes", $token)
+Set-Content -Path .env -Value $config -Encoding ascii
+Remove-Variable key, token
+```
+
+Keep `.env` private and backed up securely; never commit it. Start the services from the repository root:
+
+```powershell
+docker compose --env-file .env -f deployment/compose.yaml up -d --build
+```
+
+The site and API are available at `https://<your-domain>`. Intake remains disabled by default. After local privacy, legal, clinical, and operational approval, change `APPOINTMENT_REQUESTS_ENABLED=false` to `true` in `.env` and recreate the API:
+
+```powershell
+docker compose --env-file .env -f deployment/compose.yaml up -d --force-recreate api
+```
+
+The API is not exposed directly to the internet; Caddy proxies requests over the private Compose network and supplies the client address used by rate limiting. Persistent Docker volumes hold the encrypted request database and Caddy's TLS state. Back up the database and encryption key securely, and apply the 30-day retention limit to backups too.

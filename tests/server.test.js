@@ -19,7 +19,8 @@ before(async () => {
     adminToken,
     databasePath,
     encryptionKey,
-    requestIntakeEnabled: true
+    requestIntakeEnabled: true,
+    trustProxy: true
   });
   await new Promise((resolve, reject) => {
     server.once("error", reject);
@@ -37,6 +38,12 @@ after(async () => {
 
 test("requires strong server secrets", () => {
   assert.throws(() => readConfig({}), /APPOINTMENT_DATA_KEY/);
+  const validConfig = {
+    APPOINTMENT_DATA_KEY: "a".repeat(64),
+    APPOINTMENT_ADMIN_TOKEN: adminToken
+  };
+  assert.equal(readConfig(validConfig).trustProxy, false);
+  assert.equal(readConfig({ ...validConfig, TRUST_PROXY: "true" }).trustProxy, true);
   assert.throws(() => validateAppointmentRequest({
     fullName: "Alex Doe",
     email: "",
@@ -172,4 +179,28 @@ test("keeps appointment intake closed unless explicitly enabled", async (t) => {
     })
   });
   assert.equal(submission.status, 503);
+});
+
+test("uses the trusted proxy client address for appointment rate limiting", async () => {
+  const submit = (clientAddress) => fetch(`${baseUrl}/api/appointment-requests`, {
+    method: "POST",
+    headers: {
+      "content-type": "application/json",
+      "x-real-ip": clientAddress
+    },
+    body: JSON.stringify({
+      fullName: "Alex Doe",
+      email: "alex@example.test",
+      phone: "",
+      region: "Ngandu",
+      preferredMode: "video",
+      consent: true
+    })
+  });
+
+  for (let attempt = 0; attempt < 5; attempt += 1) {
+    assert.equal((await submit("198.51.100.10")).status, 201);
+  }
+  assert.equal((await submit("198.51.100.10")).status, 429);
+  assert.equal((await submit("198.51.100.11")).status, 201);
 });
